@@ -1,0 +1,26 @@
+# source material (撮影素材)
+raw.mp4
+*.mp4
+*.mkv
+*.mov
+*.wav
+
+# generated artifacts
+out/
+frames/
+frames_1hz/
+frames_check/
+
+# static binaries (download via docs/usage.md)
+bin/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
